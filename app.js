@@ -60,6 +60,7 @@ function render(){
     date.onchange=()=>plan(date.value)
     plan(date.value)
   }
+  window.visitorFeatures?.render(page,entry)
   window.scrollTo(0,tab&&!previous?.startsWith('intro')?positions.get(current)||0:0)
 }
 function enter(){
